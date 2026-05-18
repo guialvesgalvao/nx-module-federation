@@ -1,0 +1,1 @@
+Teste de Nx monorepo com Module Federation
